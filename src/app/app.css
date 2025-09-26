@@ -1,0 +1,29 @@
+h1 {
+  text-align: center;
+}
+
+.active{
+  font-weight: bold;
+  color:cornflowerblue;
+}
+ ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+  border: 1px solid white;
+  justify-content: center;
+  font-size: large;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #8f848478;
+}
